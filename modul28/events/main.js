@@ -1,5 +1,5 @@
-var butoni1=document.getElementById('btn1')
-var butoni2=document.getElementById('btn2')
+var butoni1=document.getElementById('btn6')
+var butoni2=document.getElementById('btn7')
 
 var teksti=document.getElementById('text1')
 
